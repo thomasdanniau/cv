@@ -1,0 +1,499 @@
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 13px; line-height: 1.6; color: #111; background: #fff; max-width: 820px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+.cv-name { font-family: Georgia, serif; font-size: 28px; font-weight: normal; margin-bottom: 4px; }
+.cv-title { font-size: 14px; color: #2a6e4e; font-weight: 500; margin-bottom: 12px; }
+.cv-contacts { display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; color: #555; padding-bottom: 1.5rem; border-bottom: 2px solid #2a6e4e; margin-bottom: 2rem; }
+.cv-contacts a { color: #2a6e4e; text-decoration: none; }
+
+.cv-body { display: grid; grid-template-columns: 2fr 1fr; gap: 2.5rem; align-items: start; }
+
+.section { margin-bottom: 2rem; }
+.section-label { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #2a6e4e; font-weight: 500; border-bottom: 1px solid #e0ddd8; padding-bottom: 4px; margin-bottom: 12px; }
+
+.profile p { font-size: 13px; color: #444; margin-bottom: 10px; }
+.profile strong { color: #111; font-weight: 600; }
+
+.edu-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.edu-table th { text-align: left; color: #555; font-weight: 500; padding: 6px 8px; border-bottom: 1px solid #e0ddd8; }
+.edu-table td { padding: 7px 8px; vertical-align: top; border-bottom: 0.5px solid #f0ede8; color: #333; }
+.edu-table td:first-child { color: #2a6e4e; font-weight: 500; white-space: nowrap; width: 110px; }
+
+.badge-group { margin-bottom: 1.25rem; }
+.badge-group-label { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #2a6e4e; font-weight: 500; border-bottom: 1px solid #e0ddd8; padding-bottom: 4px; margin-bottom: 8px; }
+.badge-sub { font-size: 11px; color: #2a6e4e; margin-bottom: 5px; font-weight: 500; }
+.badges { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 8px; }
+.badge { font-size: 11px; padding: 3px 8px; border: 1px solid #e0ddd8; border-radius: 3px; color: #555; background: #f7f6f3; }
+
+.sidebar-list { font-size: 13px; }
+.sidebar-list div { padding: 4px 0; border-bottom: 0.5px solid #f0ede8; color: #444; }
+.sidebar-list div:last-child { border-bottom: none; }
+
+.full-width { margin-top: 0; }
+
+.fiche { border: 1px solid #cde8db; border-radius: 6px; margin-bottom: 1.5rem; overflow: hidden; }
+.fiche-header { background: #e8f5ef; padding: 10px 16px; border-bottom: 1px solid #cde8db; }
+.fiche-company { font-size: 14px; font-weight: 700; color: #1a5c3a; }
+.fiche-sub { font-size: 12px; color: #2a6e4e; margin-top: 2px; }
+.fiche-grid { display: grid; grid-template-columns: 2fr 3fr; }
+.fiche-cell { padding: 12px 16px; border-bottom: 1px solid #f0ede8; }
+.fiche-cell:nth-child(odd) { border-right: 1px solid #f0ede8; }
+.fiche-cell.full { grid-column: 1 / -1; border-right: none; }
+.fiche-cell:last-child { border-bottom: none; }
+.fiche-cell-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.12em; color: #2a6e4e; font-weight: 600; margin-bottom: 5px; }
+.fiche-cell-text { font-size: 12.5px; color: #444; line-height: 1.55; }
+.fiche-badges { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+.fiche-badge { font-size: 11px; padding: 2px 8px; border: 1px solid #cde8db; border-radius: 3px; color: #2a6e4e; background: #f2fbf6; }
+
+@media print { body { padding: 1rem; } .fiche { break-inside: avoid; } }
+</style>
+
+<div class="cv-name">Thomas Danniau</div>
+<div class="cv-title">Freelance Data Strategist & Solutions Architect</div>
+<div class="cv-contacts">
+  <span>+32 476 25 70 55</span>
+  <a href="mailto:thomasdanniau@gmail.com">thomasdanniau@gmail.com</a>
+  <a href="https://www.linkedin.com/in/thomasdanniau/">linkedin.com/in/thomasdanniau</a>
+  <span>Ghent, Belgium</span>
+</div>
+
+<div class="cv-body">
+
+  <!-- LEFT COLUMN -->
+  <div>
+    <div class="section profile">
+      <div class="section-label">Profile</div>
+      <p>I am an experienced solutions architect and data strategist specializing in digital transformation, customer data strategy and marketing technology. Throughout my career I have been advising companies and agencies on how to become the digital fittest. With one foot in IT and the other in marketing, I <strong>guide organisations through the complex technology landscape</strong> and integrate solutions for diverse business objectives.</p>
+      <p>Brands I have worked with include <strong>Aveve</strong>, <strong>DPG Media Group</strong>, <strong>Liantis</strong>, <strong>D'Ieteren</strong>, <strong>Nationale Loterij</strong>, <strong>KBC</strong>, <strong>Lecot</strong>, <strong>DELA</strong>, <strong>LensGroup</strong>, <strong>Danone</strong>, <strong>Shurgard</strong>, <strong>TVH</strong>, <strong>Barco</strong>, <strong>Carglass</strong>, and many more.</p>
+      <p>Starting as a web developer in 2007, I built a solid technical foundation before transitioning to digital marketing consultancy at <strong>The Reference</strong> in 2012. Over the years my roles evolved from consultant to solution architect, designing and implementing tailored solutions across data, analytics and marketing technology. Recognized for my leadership and drive for innovation, I progressed to Solution Lead, overseeing partnerships, quality control and business development.</p>
+      <p>Currently, as data strategist and business unit manager at <strong>Stitchd</strong> (De Cronos Group), I oversee my business unit while strategically driving data projects and leveraging technology to create business success, combining my passion for innovation and business development with my expertise as a solutions architect.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Education, training & accomplishments</div>
+      <table class="edu-table">
+        <thead><tr><th>Type</th><th>Description</th><th>Institute</th></tr></thead>
+        <tbody>
+          <tr><td>Education</td><td>Bachelor Multimedia and Communication Technology (2003–2007)</td><td>PIH Kortrijk</td></tr>
+          <tr><td>Courses & soft skills</td><td>Communication & consultation, Group management, Psycho-pedagogic competence, General teaching competence, Pitch with Google, Time Management, Feedback & coaching, Presentation skills, Goesting in leiderschap, Teamlead coaching</td><td>CVO Kisp, Google, Talenthike</td></tr>
+          <tr><td>Certifications</td><td>Google Analytics, Mobile App Analytics, AdWords, Adobe Analytics Business Practitioner, Marketo Certified Expert, SQL Analytics on Databricks, Amplitude Foundations</td><td>Google, Adobe, Databricks, Amplitude</td></tr>
+          <tr><td style="vertical-align:top;">Awards</td><td style="vertical-align:top;">Sitecore MVP 2016, 2017 & 2018<br>Best use of personalization Benelux & France 2018<br>Bronze MIXX Award Best Use of Data Technology (2023)</td><td style="vertical-align:top;">Sitecore, IAB</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Event speaking</div>
+      <table class="edu-table">
+        <thead><tr><th>Conference</th><th>Topic</th><th>Company</th></tr></thead>
+        <tbody>
+          <tr><td style="vertical-align:top;">GA4 launch event (2022)<br>GA User Conference<br>GA Business Conference</td><td style="vertical-align:top;">Collect insights and link Marketing with Cloud<br>Cross Device Tracking Automated<br>Integrated reporting</td><td style="vertical-align:top;">Google</td></tr>
+          <tr><td style="vertical-align:top;">Sitecore MVP Summit (Orlando)<br>Sitecore User Conference</td><td style="vertical-align:top;">Award winning Carglass case<br>How to get started with personalization</td><td style="vertical-align:top;">Sitecore</td></tr>
+          <tr><td style="vertical-align:top;">Activation meetup (2022)</td><td style="vertical-align:top;">Generating value from customer data in a compliant way</td><td style="vertical-align:top;">Actito</td></tr>
+          <tr><td style="vertical-align:top;">The bigger picture in retail (2019)</td><td style="vertical-align:top;">Quantifying the omnichannel effect</td><td style="vertical-align:top;">Retail Detail</td></tr>
+          <tr><td style="vertical-align:top;">Customer data event (2022)<br>More Than Digital Day<br>Analytics Event (New York)<br>Sitecore Symposium Recap</td><td style="vertical-align:top;">Generating value from customer data<br>Cross channel Reporting<br>If you can measure it, you can make it happen<br>Salesforce & Sitecore are better together</td><td style="vertical-align:top;">The Reference</td></tr>
+          <tr><td style="vertical-align:top;">The Cronos Circle Data Event</td><td style="vertical-align:top;">Ready for a cookieless future</td><td style="vertical-align:top;">Cronos</td></tr>
+          <tr><td style="vertical-align:top;">Data Talks<br>Data Talks</td><td style="vertical-align:top;">How B2B companies turn customer data into growth<br>Marketing Analytics beyond GA4</td><td style="vertical-align:top;">Stitchd</td></tr>
+          <tr><td style="vertical-align:top;">Digital Disruption Day</td><td style="vertical-align:top;">The future of data driven marketing</td><td style="vertical-align:top;">Invisible Puppy</td></tr>
+          <tr><td style="vertical-align:top;">Guestlecture</td><td style="vertical-align:top;">The value of data</td><td style="vertical-align:top;">University of Ghent</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- RIGHT COLUMN -->
+  <div>
+    <div class="badge-group">
+      <div class="badge-group-label">Specialism</div>
+      <div class="badges">
+        <span class="badge"><strong>Customer Data Strategy</strong></span>
+        <span class="badge"><strong>Customer Data Architecture</strong></span>
+        <span class="badge"><strong>Vendor Evaluation & Selection Advisory</strong></span>
+        <span class="badge"><strong>Roadmap definition</strong></span>
+        <span class="badge">Onboarding and adoption plan</span>
+        <span class="badge">Change management plan</span>
+        <span class="badge">Stakeholder alignment</span>
+        <span class="badge">Data governance</span>
+        <span class="badge">TCO & ROI estimation</span>
+      </div>
+    </div>
+    <div class="badge-group">
+      <div class="badge-group-label">Solutions</div>
+      <div class="badge-sub">Data activation</div>
+      <div class="badges"><span class="badge"><strong>Voyado</strong></span><span class="badge"><strong>Bloomreach</strong></span><span class="badge"><strong>HighTouch</strong></span><span class="badge"><strong>Segment</strong></span><span class="badge">Dynamics 365 Customer Insights</span><span class="badge">HubSpot</span><span class="badge">Salesforce MC</span><span class="badge">BlueConic</span><span class="badge">Apollo.io</span></div>
+      <div class="badge-sub">Analytics & Reporting</div>
+      <div class="badges"><span class="badge"><strong>GA4</strong></span><span class="badge"><strong>Amplitude</strong></span><span class="badge"><strong>GTM</strong></span><span class="badge">PiwikPro</span><span class="badge">Adobe Analytics</span><span class="badge">Adobe Launch</span><span class="badge">Looker Studio</span><span class="badge">PowerBI</span></div>
+      <div class="badge-sub">Data infrastructure, AI & Automation</div>
+      <div class="badges"><span class="badge"><strong>BigQuery</strong></span><span class="badge"><strong>FiveTran</strong></span><span class="badge">Claude</span><span class="badge">Databricks</span><span class="badge">Hevo</span><span class="badge">Supermetrics</span><span class="badge">Zapier</span><span class="badge">N8N</span></div>
+      <div class="badge-sub">Solution architecture & project management</div>
+      <div class="badges"><span class="badge"><strong>Miro</strong></span><span class="badge"><strong>Confluence</strong></span><span class="badge">MS Visio</span><span class="badge">JIRA</span><span class="badge">Teamleader Orbit</span><span class="badge">Azure DevOps</span></div>
+    </div>
+    <div class="badge-group">
+      <div class="badge-group-label">Languages</div>
+      <div class="sidebar-list">
+        <div>Dutch: native</div>
+        <div>English: fluent</div>
+        <div>French: functional</div>
+      </div>
+    </div>
+    <div class="badge-group">
+      <div class="badge-group-label">Location</div>
+      <div class="sidebar-list">
+        <div>Ghent, Belgium</div>
+        <div>Available Sept 2026</div>
+        <div>Remote & on-site</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- PAGE 2 -->
+<div style="margin-top:3rem;padding-top:2rem;border-top:2px solid #2a6e4e;">
+  <div style="font-size:11px;color:#2a6e4e;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:6px;">Thomas Danniau</div>
+  <div style="font-family:Georgia,serif;font-size:20px;font-weight:normal;margin-bottom:2rem;color:#111;">Project experience & cases</div>
+
+  <div class="fiche" style="border-color:#1a5c3a;">
+    <div class="fiche-header" style="background:#1a5c3a;">
+      <div class="fiche-company" style="color:#fff;">Stitchd Ghent</div>
+      <div class="fiche-sub" style="color:rgba(255,255,255,0.8);">Diverse solution architecture and analytics projects &nbsp;·&nbsp; Sep 2023 – current &nbsp;·&nbsp; Business Unit Manager</div>
+    </div>
+    <div class="fiche-grid">
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Role & responsibilities</div>
+        <div class="fiche-cell-text"><strong>Business development:</strong> develop a go-to-market strategy to build a solid presence in East and West Flanders, focused on customer acquisition through events, content marketing and first-time projects.<br><br>
+        <strong>Project coordination:</strong> end-to-end ownership of client projects including scoping, planning, stakeholder alignment and delivery across data and martech tracks.<br><br>
+        <strong>Team coordination:</strong> day-to-day guidance and workload management of a multidisciplinary team of consultants, ensuring quality delivery and continuous growth.</div>
+      </div>
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Solutions & services</div>
+        <div class="fiche-cell-text" style="margin-bottom:0.75rem;">Project Discovery, Training & coaching, PoC definition and implementation, Workshop facilitation, Stakeholder interviews, Data & digital marketing strategy, MarTech selection & roadmap, Data quality & compliance, Event-driven tracking framework, Server-side tracking, Data quality audits</div>
+        <div class="fiche-cell-label" style="margin-top:0.75rem;">Clients</div>
+        <div class="fiche-cell-text">Liantis, DPG Online Services, Lecot, House of Talents, X²O, Bel&Bo, Sioen</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fiche">
+    <div class="fiche-header">
+      <div class="fiche-company">Liantis (via Stitchd)</div>
+      <div class="fiche-sub">Product Analytics adoption &nbsp;·&nbsp; Jan 2026 – Jun 2026 &nbsp;·&nbsp; Solution Architect & Data Strategist</div>
+    </div>
+    <div class="fiche-grid">
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Needs & challenges</div>
+        <div class="fiche-cell-text">My Liantis is a digital portal bundling all Liantis online services for entrepreneurs and employers. Despite its broad offering, the platform lacked meaningful analytics, with no insight into who users were, how they behaved, or which features drove engagement.<br><br>The mission: select, implement and configure a product analytics solution to capture cross-application events, define user engagement KPIs, and build a centralized view of customer behaviour to support a broader portal redesign.</div>
+      </div>
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Solutions & services</div>
+        <div class="fiche-cell-text">
+          <strong>Tool selection:</strong> sharpening selection criteria, drafting the RFP, supporting the full vendor selection process including scoring card definition, market exploration and delivering a concrete recommendation.<br><br>
+          <strong>Implementation:</strong> developing a dynamic tagging approach, drafting a detailed implementation workbook, setting up a scalable data structure and configuring the selected tool.<br><br>
+          <strong>Analysis & visualisation:</strong> developing KPI reporting and user journey visualisations.<br><br>
+          <strong>Enablement:</strong> empowering Liantis to work independently with the solution through a train-the-trainer concept, maximising adoption and ROI.
+        </div>
+        <div class="fiche-badges" style="margin-top:0.75rem;">
+          <span class="fiche-badge">Amplitude</span>
+          <span class="fiche-badge">Google Tag Manager</span>
+          <span class="fiche-badge">Databricks</span>
+        </div>
+      </div>
+      <div class="fiche-cell full" style="background:#E8F5EE;border-top:1px solid #cde8db;">
+        <div style="border-left:3px solid #2a6e4e;padding-left:12px;">
+          <div style="font-size:13px;color:#1a5c3a;font-style:italic;line-height:1.6;margin-bottom:6px;">"The added value of Stitchd lies in their pragmatic approach and ability to quickly align with our context. Throughout all phases of the project - from strategic choices to technical implementation - Thomas took on a strong leading role, resulting in a very successful implementation."</div>
+          <div style="font-size:11px;color:#2a6e4e;font-weight:500;">Annelies Haelterman, Product Owner, Liantis</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fiche">
+    <div class="fiche-header">
+      <div class="fiche-company">Arvesta (Aveve) (via Stitchd)</div>
+      <div class="fiche-sub">Data-driven marketing transformation track &nbsp;·&nbsp; Dec 2024 – Dec 2025 &nbsp;·&nbsp; Technical Lead</div>
+    </div>
+    <div class="fiche-grid">
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Needs & challenges</div>
+        <div class="fiche-cell-text">Aveve aimed to boost customer loyalty by reactivating passive cardholders, strengthening brand connection through personalized experiences, and supporting growth ambitions via increased customer lifetime value. A key challenge was the limited insight into customer preferences and behaviour, making data enrichment and data-driven marketing central to the strategy.</div>
+      </div>
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Solutions & services</div>
+        <div class="fiche-cell-text" style="margin-bottom:0.5rem;"><strong>Data activation discovery:</strong> analysis of the as-is situation in close collaboration with Marketing, IT, Category managers and Dircom stakeholders, resulting in a clear, tailored strategy and set of recommendations for a future-proof customer data architecture and organization, supported by a phased implementation & migration roadmap fully integrated into the ecosystem and its broader landscape.<br><br><strong>Vendor Evaluation & Selection Advisory:</strong> advisory for a new Engagement & Loyalty platform, including market exploration, drafting the RFI & RFP, supporting the full vendor selection process through demos, scoring card definition, pricing indication and negotiations, delivering a concrete recommendation. Moving from a long list of 6 vendors to a preferred partner and integration plan.<br><br><strong>Platform implementation, integration & migration:</strong> overseeing the implementation and migration phase of the customer engagement & loyalty platform into the ecosystem, with the cash register as a key integration point. Focusing on data quality, integration and big-bang migration while orchestrating multiple technical teams (Integration, Data, Web & Marketing).</div>
+        <div class="fiche-badges">
+          <span class="fiche-badge">Voyado</span>
+          <span class="fiche-badge">Databricks</span>
+          <span class="fiche-badge">LS Retail</span>
+        </div>
+      </div>
+      <div class="fiche-cell full" style="background:#E8F5EE;border-top:1px solid #cde8db;">
+        <div style="border-left:3px solid #2a6e4e;padding-left:12px;">
+          <div style="font-size:13px;color:#1a5c3a;font-style:italic;line-height:1.6;margin-bottom:6px;">"Moving fluidly between strategic thinking and concrete delivery, between the IT side and the commercial marketing side. Being able to work along both of those axes is, for me, one of Thomas's core strengths."</div>
+          <div style="font-size:11px;color:#2a6e4e;font-weight:500;">Peter De Mey, Marketing Director, Aveve</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fiche">
+    <div class="fiche-header">
+      <div class="fiche-company">Nationale Loterij (via Stitchd)</div>
+      <div class="fiche-sub">Marketing Engagement Platform &nbsp;·&nbsp; Mar 2026 – Jul 2026 &nbsp;·&nbsp; Customer Engagement Expert</div>
+    </div>
+    <div class="fiche-grid">
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Needs & challenges</div>
+        <div class="fiche-cell-text">Nationale Loterij was in the middle of a large-scale migration to a new customer engagement platform. They required support in overseeing and orchestrating the data event streams across multiple solutions, as well as hands-on expertise in CDP configuration and data activation to ensure a successful transition and adoption.</div>
+      </div>
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Solutions & services</div>
+        <div class="fiche-cell-text">Developed a comprehensive implementation plan and workbook to guide the migration and integration of the new customer engagement platform. Focused on data unification across multiple sources, ensuring a clean and consistent customer data foundation through rigorous data quality testing and validation.<br><br>Defined and implemented a campaign tracking approach to enable end-to-end measurement of marketing performance across channels. Supported the technical teams in aligning on data structures, event streams and activation logic throughout the migration process.</div>
+        <div class="fiche-badges" style="margin-top:0.75rem;">
+          <span class="fiche-badge">Bloomreach</span>
+          <span class="fiche-badge">Adobe Analytics</span>
+          <span class="fiche-badge">Adobe Launch</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fiche">
+    <div class="fiche-header">
+      <div class="fiche-company">DPG Online Services (via Stitchd)</div>
+      <div class="fiche-sub">HubSpot CRM Discovery &nbsp;·&nbsp; Dec 2025 – Mar 2026 &nbsp;·&nbsp; Solutions Architect</div>
+    </div>
+    <div class="fiche-grid">
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Needs & challenges</div>
+        <div class="fiche-cell-text">DPG contacted MakeWaves and Stitchd to assess the current situation and define a pragmatic roadmap for implementing HubSpot within the existing ecosystem, using this initiative as momentum to improve the overall architecture. The key challenge: finding the right <strong>balance between building a sustainable, standardized foundation and enabling fast, pragmatic integrations in the short term</strong>, while identifying low-hanging fruit where measurable business value can be delivered quickly.</div>
+      </div>
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Solutions & services</div>
+        <div class="fiche-cell-text" style="margin-bottom:0.75rem;"><strong>Data activation discovery:</strong> the analysis was conducted in close collaboration with stakeholders from Marketing, IT, and Customer Care through interviews and validation sessions, ensuring alignment on constraints, priorities, and expectations. The outcome is a clear, tailored strategy and set of recommendations for a future-proof <strong>customer data architecture</strong> and organization, supported by a <strong>phased CRM implementation roadmap</strong> that is fully integrated into the ecosystem and its broader landscape.</div>
+        <div class="fiche-cell-text">
+          1. Align on use cases & business requirements<br>
+          2. Assess challenges and potential improvements<br>
+          3. Recommended to-be architecture: topology, business process modeling, source-to-consumer mapping, license cost indication<br>
+          4. Defining the MVP pillars & project approach
+        </div>
+        <div class="fiche-badges" style="margin-top:0.5rem;">
+          <span class="fiche-badge">HubSpot</span>
+          <span class="fiche-badge">AWS API Gateway</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fiche">
+    <div class="fiche-header">
+      <div class="fiche-company">NDA, Belgian financial institution (via Stitchd)</div>
+      <div class="fiche-sub">Data activation study &nbsp;·&nbsp; Jan 2024 – Jun 2024 &nbsp;·&nbsp; Solution Architect & Data Strategist</div>
+    </div>
+    <div class="fiche-grid">
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Needs & challenges</div>
+        <div class="fiche-cell-text">Optimize customer experience across the full journey: behavioral personalization, data-based personalization, external audience targeting, human channel targeting, and E2E flow visibility.</div>
+      </div>
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Solutions & services</div>
+        <div class="fiche-cell-text"><strong>Data activation discovery:</strong><br>
+          • Stakeholder interviews & requirement definition (via KANO survey)<br>
+          • Evaluate challenges and limitations in the as-is architecture<br>
+          • Create an overall technical vision and roadmap based on the business needs<br>
+          • Topology from as-is & to-be solution architecture<br>
+          • Develop a solution architecture and estimate workload for digital challenges<br>
+          • Vendor selection & technology roadmap<br>
+          • Proof of Concept definition
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fiche">
+    <div class="fiche-header">
+      <div class="fiche-company">D'Ieteren (via Stitchd)</div>
+      <div class="fiche-sub">Data activation study &nbsp;·&nbsp; Nov 2023 – May 2024 &nbsp;·&nbsp; Solution Architect & Data Strategist</div>
+    </div>
+    <div class="fiche-grid">
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Needs & challenges</div>
+        <div class="fiche-cell-text">Identified data flows and critical limitations: low identification rate, data consent, architecture constraints, data freshness, and the shift from analysis to activation purposes.</div>
+      </div>
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Solutions & services</div>
+        <div class="fiche-cell-text" style="margin-bottom:0.5rem;">Recommended a composable CDP focused on segmentation and activation. Conducted vendor evaluation and implemented a proof of value before full-scale implementation.</div>
+        <div class="fiche-badges">
+          <span class="fiche-badge">Hightouch</span>
+          <span class="fiche-badge">Databricks</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fiche" style="border-color:#1a5c3a;">
+    <div class="fiche-header" style="background:#1a5c3a;">
+      <div class="fiche-company" style="color:#fff;">The Reference / Emakina / EPAM Systems</div>
+      <div class="fiche-sub" style="color:rgba(255,255,255,0.8);">Solution Lead &nbsp;·&nbsp; Jan 2018 – Aug 2023</div>
+    </div>
+    <div class="fiche-grid">
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Role & responsibilities</div>
+        <div class="fiche-cell-text">
+          <strong>Business development</strong><br>
+          • Business development and presales for prospects and key accounts<br>
+          • Bid management and pitching proposals<br><br>
+          <strong>Solution architecture</strong><br>
+          • Data strategy, solution architecture and implementation roadmap for key accounts<br><br>
+          <strong>Team leadership</strong><br>
+          • Onboarding, performance reviews and growth path development for the data team<br>
+          • Planning & workload forecasting of the data team<br>
+          • Developing a nearshoring delivery team<br><br>
+          <strong>Quality & innovation</strong><br>
+          • Quality control and way of working of data and digital marketing services<br>
+          • Innovation & partner management (R&D, training & certification)<br>
+          • Developing and maintaining a competitive service offering
+        </div>
+      </div>
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Partners</div>
+        <div class="fiche-cell-text" style="margin-bottom:0.75rem;">Google, Microsoft, Segment, BlueConic, HubSpot, Hevo Data, Sitecore, Selligent, Salesforce, Kameleoon, DPG Media, Medialaan</div>
+        <div class="fiche-cell-label" style="margin-top:0.75rem;">Clients</div>
+        <div class="fiche-cell-text">TVH, Shurgard, Schlumberger, Danone, Lecot, Barco, Bekaert, Luminus, Hudson, Vlerick Business School, Barry Callebaut, BASE, Ansell, SD Worx, De Morgen</div>
+      </div>
+      <div class="fiche-cell full" style="background:#fff8e6;border-top:1px solid #f0d080;">
+        <div style="border-left:3px solid #c8960a;padding-left:12px;">
+          <div style="font-size:13px;color:#7a5c00;font-style:italic;line-height:1.6;margin-bottom:6px;">🏆 Sitecore MVP Digital Strategist 2016, 2017 & 2018</div>
+          <div style="font-size:11px;color:#c8960a;font-weight:500;">Sitecore</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fiche">
+    <div class="fiche-header">
+      <div class="fiche-company">DELA (via The Reference)</div>
+      <div class="fiche-sub">Generating value from customer data in a compliant way &nbsp;·&nbsp; Apr 2021 – Jun 2023 &nbsp;·&nbsp; Solution Architect & Technical Lead</div>
+    </div>
+    <div class="fiche-grid">
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Needs & challenges</div>
+        <div class="fiche-cell-text">Build a future-proof solution for digital intelligence aligned with all stakeholders:<br><br>
+          Sales and marketing want a holistic view of the customer and its journey.<br><br>
+          Legal is very strict on all privacy regulations regardless of business consequences.<br><br>
+          IT had a precise vision on the company's solution architecture and considered marketing data as a low priority.
+        </div>
+      </div>
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Solutions & services</div>
+        <div class="fiche-cell-text" style="margin-bottom:0.75rem;">
+          <strong>Strategy & governance</strong><br>
+          Data quality & compliance assessment with legal partner (Serius Legal)<br>
+          Privacy & security policy definition with IT partners<br>
+          Vendor selection & technology roadmap<br>
+          TCO estimation and business case for future projects<br><br>
+          <strong>Analytics & data infrastructure</strong><br>
+          New generation analytics for a cookieless future<br>
+          Cookie consent management and optimization<br>
+          Flexible, scalable data warehouse (Azure) and BI infrastructure (PowerBI)<br>
+          Automated anomaly detection via custom ML algorithm<br><br>
+          <strong>CDP & activation</strong><br>
+          Proof of Value definition and implementation via CDP
+        </div>
+        <div class="fiche-badges">
+          <span class="fiche-badge">Dynamics 365 Customer Insights</span>
+          <span class="fiche-badge">Azure</span>
+          <span class="fiche-badge">BigQuery</span>
+          <span class="fiche-badge">PowerBI</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fiche">
+    <div class="fiche-header">
+      <div class="fiche-company">LensGroup (via The Reference)</div>
+      <div class="fiche-sub">CDP + Data warehouse &nbsp;·&nbsp; Dec 2022 – Jun 2023 &nbsp;·&nbsp; Solution Architect & Project Lead</div>
+    </div>
+    <div class="fiche-grid">
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Needs & challenges</div>
+        <div class="fiche-cell-text">Make data accessible for multiple stakeholders in a safe and secure way. Increase the ROI of marketing campaigns. Increase the service level towards clients.</div>
+      </div>
+      <div class="fiche-cell">
+        <div class="fiche-cell-label">Solutions & services</div>
+        <div class="fiche-cell-text" style="margin-bottom:0.75rem;">Developed a composable data ecosystem combining Segment as CDP, BigQuery as data warehouse, and PowerBI as data intelligence solution. Segment orchestrated data pipelines in a low-code environment via ETL and rETL, unlocking new use cases including:<br><br>Connecting online and offline data for an omnichannel experience<br>RFM analysis and segmentation based on online and offline shopping behavior<br>Data aggregation and visualization</div>
+        <div class="fiche-badges">
+          <span class="fiche-badge">Segment</span>
+          <span class="fiche-badge">BigQuery</span>
+          <span class="fiche-badge">PowerBI</span>
+        </div>
+      </div>
+      <div class="fiche-cell full" style="background:#fff8e6;border-top:1px solid #f0d080;">
+        <div style="border-left:3px solid #c8960a;padding-left:12px;">
+          <div style="font-size:13px;color:#7a5c00;font-style:italic;line-height:1.6;margin-bottom:6px;">🏆 Bronze MIXX Award 2023: Best use of data technology</div>
+          <div style="font-size:11px;color:#c8960a;font-weight:500;">IAB Belgium</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fiche">
+    <div class="fiche-header">
+      <div class="fiche-company">Danone (via The Reference)</div>
+      <div class="fiche-sub">Digital Intelligence &nbsp;·&nbsp; Oct 2022 – Apr 2023 &nbsp;·&nbsp; Solution Architect & Project Lead</div>
+    </div>
+    <div class="fiche-grid">
+      <div class="fiche-cell full">
+        <div class="fiche-cell-label">Solutions & services</div>
+        <div class="fiche-cell-text">
+          • Project coordinator & solution architect<br>
+          • Defining a data governance framework for all data analytics questions, business support and developments<br>
+          • Future roadmap design with strong focus on how digital data could support further business development<br>
+          • Supporting management in the adaptation of a more mature digital data culture<br>
+          • Define and design a generic and future-proof tracking approach for all Alpro brands in multiple regions<br>
+          • Business requirement gathering and translation into an event-driven data tracking framework<br>
+          • Implementation & configuration in Google Tag Manager, Google Analytics 4 & BigQuery<br>
+          • Integration & facilitation Google Looker Studio reporting with a data warehouse as primary source<br>
+          • In-house demos and trainings for GTM, Google Analytics, BigQuery, Google Looker Studio<br>
+          • Implement tracking improvements via an agile approach (Server-side Tracking, extra events, data warehouse sources, custom metrics)<br>
+          • Project innovation: scheduled email with insights & recommendations based on ChatGPT
+        </div>
+        <div class="fiche-badges" style="margin-top:0.75rem;">
+          <span class="fiche-badge">GTM</span>
+          <span class="fiche-badge">GA4</span>
+          <span class="fiche-badge">BigQuery</span>
+          <span class="fiche-badge">Looker Studio</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fiche">
+    <div class="fiche-header">
+      <div class="fiche-company">Carglass (via The Reference)</div>
+      <div class="fiche-sub">Context marketing & personalization &nbsp;·&nbsp; Sep 2017 – Dec 2018 &nbsp;·&nbsp; Solution Architect</div>
+    </div>
+    <div class="fiche-grid">
+      <div class="fiche-cell full">
+        <div class="fiche-cell-label">Solutions & services</div>
+        <div class="fiche-cell-text" style="margin-bottom:0.75rem;">
+          Context marketing workshops to define goals, segments and personalization scenarios<br>
+          Create backlog & prioritize scenarios<br>
+          Setup personalization scenarios in production: personalized booking flow, upsell retail products, cross-sell body repair service, pre-filled forms<br>
+          Setup continuous process for context marketing
+        </div>
+        <div class="fiche-badges">
+          <span class="fiche-badge">Sitecore</span>
+        </div>
+      </div>
+      <div class="fiche-cell full" style="background:#fff8e6;border-top:1px solid #f0d080;">
+        <div style="border-left:3px solid #c8960a;padding-left:12px;">
+          <div style="font-size:13px;color:#7a5c00;font-style:italic;line-height:1.6;margin-bottom:6px;">🏆 Sitecore Award: Best use of personalization Benelux & France 2018</div>
+          <div style="font-size:11px;color:#c8960a;font-weight:500;">Sitecore</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
